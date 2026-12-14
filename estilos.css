@@ -1,0 +1,253 @@
+:root {
+  --papel: #f4efe6;
+  --tinta: #241c16;
+  --suave: #6e6258;
+  --cuero: #7c3b28;
+  --cuero-oscuro: #4a2418;
+  --linea: #e3d6c4;
+  --ficha: #fffdf8;
+  --aviso: #efe4d2;
+  --sombra: 0 18px 40px rgba(74, 36, 24, 0.08);
+  --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+  --sans: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(circle at top, rgba(255, 252, 246, 0.9), transparent 42%),
+    var(--papel);
+  color: var(--tinta);
+  font-family: var(--sans);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.cabecera {
+  padding: 4.5rem 1.5rem 2.5rem;
+  text-align: center;
+  background: var(--cuero-oscuro);
+  color: #f8f1e6;
+}
+
+.lugar {
+  margin: 0 0 0.8rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  color: #e7c7a4;
+}
+
+.cabecera h1 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+}
+
+.subtitulo {
+  margin: 1rem 0 0;
+  font-family: var(--serif);
+  font-style: italic;
+  color: #f0d7c2;
+}
+
+.aviso {
+  max-width: 46rem;
+  margin: 1.5rem auto 0;
+  padding: 0.9rem 1.1rem;
+  background: var(--aviso);
+  border-left: 4px solid var(--cuero);
+  color: var(--cuero-oscuro);
+  font-size: 0.95rem;
+}
+
+.pagina {
+  display: grid;
+  grid-template-columns: minmax(0, 42rem) 18rem;
+  gap: 3rem;
+  width: min(72rem, calc(100% - 2.5rem));
+  margin: 0 auto;
+  padding: 2rem 0 4rem;
+  align-items: start;
+}
+
+article {
+  padding: 2.4rem 0 2.6rem;
+  border-bottom: 1px solid var(--linea);
+}
+
+article header time {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: var(--cuero);
+  font-size: 0.82rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+article h2 {
+  margin: 0;
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 500;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin: 0.9rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.tags li {
+  padding: 0.15rem 0.55rem;
+  border: 1px solid var(--linea);
+  border-radius: 999px;
+  color: var(--suave);
+  font-size: 0.78rem;
+  letter-spacing: 0.02em;
+}
+
+.cuerpo p {
+  margin: 0 0 0.95rem;
+}
+
+.cuerpo p:last-child {
+  margin-bottom: 0;
+}
+
+figure {
+  margin: 0 0 1.2rem;
+}
+
+figure img {
+  display: block;
+  width: auto;
+  max-width: 100%;
+  max-height: 36rem;
+  margin: 0 auto;
+  background: #efe6d8;
+  box-shadow: var(--sombra);
+}
+
+aside {
+  position: sticky;
+  top: 1.25rem;
+  display: grid;
+  gap: 1.25rem;
+}
+
+.ficha,
+.indice {
+  padding: 1.25rem 1.2rem 1.35rem;
+  background: var(--ficha);
+  border: 1px solid var(--linea);
+}
+
+.ficha h2,
+.indice h2,
+.ficha h3 {
+  margin: 0 0 0.7rem;
+  font-family: var(--serif);
+  font-weight: 500;
+}
+
+.ficha h3 {
+  margin-top: 1.2rem;
+  font-size: 1.05rem;
+}
+
+.ficha p,
+.ficha dd {
+  margin: 0 0 0.7rem;
+  color: var(--tinta);
+  font-size: 0.95rem;
+}
+
+.ficha dt {
+  margin-top: 0.7rem;
+  color: var(--suave);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.ficha dl {
+  margin: 0;
+}
+
+.visitas {
+  color: var(--cuero-oscuro);
+  font-weight: 600;
+}
+
+a {
+  color: var(--cuero);
+}
+
+.enlace {
+  display: inline-block;
+  margin-top: 0.4rem;
+  font-weight: 650;
+}
+
+.indice ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.indice li + li {
+  border-top: 1px solid var(--linea);
+}
+
+.indice a {
+  display: block;
+  padding: 0.65rem 0;
+  color: var(--tinta);
+  text-decoration: none;
+  font-size: 0.92rem;
+  line-height: 1.3;
+}
+
+.indice a span {
+  display: block;
+  margin-bottom: 0.15rem;
+  color: var(--suave);
+  font-size: 0.75rem;
+}
+
+.indice a:hover {
+  color: var(--cuero);
+}
+
+@media (max-width: 860px) {
+  .pagina {
+    grid-template-columns: 1fr;
+    width: min(42rem, calc(100% - 1.5rem));
+  }
+
+  aside {
+    position: static;
+    order: -1;
+  }
+
+  .cabecera {
+    padding: 3rem 1.1rem 2rem;
+  }
+}
